@@ -1,7 +1,11 @@
 function toCase(text) {
   // write your code here
-	let lower=text.toLowerCase();
-	let upper=text.toUpperCase();
+	if(text.length===0 || text===null){
+		return "-"
+	}
+	
+	let lower=text.toLowerCase().trim();
+	let upper=text.toUpperCase().trim();
 
 	return `${lower}-${upper}`
 }
